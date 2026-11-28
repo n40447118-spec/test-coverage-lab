@@ -1,0 +1,9 @@
+{
+  "name": "green-isnt-proof",
+  "version": "1.0.0",
+  "description": "Green Isn't Proof – detect test gaps with seeded defects.",
+  "scripts": {
+    "test": "node --test tests/fee.test.js"
+  },
+  "license": "MIT"
+}

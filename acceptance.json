@@ -1,0 +1,16 @@
+{
+  "units": "integer_cents",
+  "baseline": [
+    {"subtotal": 2500, "express": false, "expected": 499},
+    {"subtotal": 7500, "express": false, "expected": 0}
+  ],
+  "probes": [
+    {"mutation": "threshold_strictly_greater", "subtotal": 5000, "express": false, "expected": 0, "wrong": 499},
+    {"mutation": "ignore_express", "subtotal": 2500, "express": true, "expected": 599, "wrong": 499},
+    {"mutation": "apply_free_shipping_before_express", "subtotal": 7500, "express": true, "expected": 599, "wrong": 0}
+  ],
+  "acceptance": {
+    "before": {"clean_failures": 0, "seeded_defects_detected": 0, "seeded_defects_total": 3},
+    "after": {"clean_failures": 0, "seeded_defects_detected": 3, "seeded_defects_total": 3}
+  }
+}
